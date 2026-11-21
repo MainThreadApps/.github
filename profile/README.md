@@ -5,7 +5,7 @@
 
 **The free, universal IPTV player for Android — Apple TV coming next.**
 
-[![Website](https://img.shields.io/badge/Website-genovaiptv.github.io-6c63ff.svg)](https://genovaiptv.github.io/genova-public/)
+[![Website](https://img.shields.io/badge/Website-mainthreadapps.com-6c63ff.svg)](https://mainthreadapps.com/genovaiptv/)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Install-3ddc84.svg)](https://play.google.com/store/apps/details?id=com.genova.player)
 [![Public beta](https://img.shields.io/badge/Public%20beta-Opt%20in-6c63ff.svg)](https://play.google.com/apps/testing/com.genova.player)
 
@@ -41,7 +41,7 @@ Built with Kotlin Multiplatform + Compose Multiplatform.
 
 ## Get involved
 
-- 🌐 **Product page & downloads** — [genovaiptv.github.io/genova-public](https://genovaiptv.github.io/genova-public/)
+- 🌐 **Product page & downloads** — [mainthreadapps.com/genovaiptv](https://mainthreadapps.com/genovaiptv/)
 - 🐛 **Report a bug** — [GitHub Issues](https://github.com/GenovaIPTV/genova-public/issues)
 - 💬 **Community & feedback** — [GitHub Discussions](https://github.com/GenovaIPTV/genova-public/discussions)
 
