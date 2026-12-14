@@ -42,8 +42,8 @@ Built with Kotlin Multiplatform + Compose Multiplatform.
 ## Get involved
 
 - 🌐 **Product page & downloads** — [mainthreadapps.com/genovaiptv](https://mainthreadapps.com/genovaiptv/)
-- 🐛 **Report a bug** — [GitHub Issues](https://github.com/GenovaIPTV/genova-public/issues)
-- 💬 **Community & feedback** — [GitHub Discussions](https://github.com/GenovaIPTV/genova-public/discussions)
+- 🐛 **Report a bug** — [GitHub Issues](https://github.com/MainThreadApps/genova-public/issues)
+- 💬 **Community & feedback** — [GitHub Discussions](https://github.com/MainThreadApps/genova-public/discussions)
 
 ---
 
